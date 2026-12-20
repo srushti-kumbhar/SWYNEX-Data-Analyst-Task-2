@@ -1,0 +1,22 @@
+TASK 2: SALES AND MARGIN ANALYSIS
+
+Valid transactions analysed: 483
+Returned transactions: 39
+Non-returned transactions: 444
+Total net sales: 699180.00
+Total cost: 454517.12
+Total gross profit: 244662.88
+Overall gross margin: 34.99%
+
+KEY FINDINGS
+1. Highest net-sales category: Home (190450.00).
+2. Highest net-sales month: 2026-03 (150400.00).
+3. Highest return-rate region: South (9.73%).
+
+ASSUMPTIONS AND LIMITATIONS
+- Returned transactions are excluded from net sales and cost.
+- All valid transactions, including returns, are included in the return-rate denominator.
+- Margin is reported as N/A where net sales are zero.
+- Values are in the dataset's supplied units; no currency is assumed.
+- The analysis uses the cleaned Task 1 dataset, not the raw input.
+- The synthetic row is used only for the constraint validation test.

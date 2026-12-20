@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,483 valid rows; 39 returns; 444 non-returns; sales reconcile,483 rows; 39 returns; 444 non-returns; difference=0.00,PASS,clean_transactions.csv and analysis_quality_log.csv
+T02,Missing or empty input,Missing and empty input should be rejected,Missing file rejected=True; empty data rejected=True,PASS,Input validation checks in analyze_sales_margins.py
+T03,Constraint violation,Negative quantity should be rejected,Synthetic negative-quantity row rejected,PASS,Synthetic validation test in analyze_sales_margins.py
