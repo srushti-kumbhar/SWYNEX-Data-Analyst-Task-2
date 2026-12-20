@@ -1,4 +1,3 @@
-
 # SWYNEX Technologies – Data Analyst Internship
 ## Task 2: Sales and Margin Analysis
 
@@ -125,3 +124,6 @@ The generated reports and workbook are saved in the `output` folder.
 ### 11. Conclusion
 
 The analysis successfully calculated retail sales and profitability metrics across monthly, category, and regional dimensions. All three validation tests passed, and the results were exported into an Excel workbook and supporting CSV and text reports.
+=======
+# SWYNEX-Data-Analyst-Task-2
+Retail Sales and Margin Analysis – SWYNEX Data Analyst Internship
